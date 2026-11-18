@@ -1,45 +1,39 @@
-# 👋 Hi, I'm Raaz
+# Hi, I'm Raaz 👋
 
-**Forward Deployed Engineer & Full-Stack Developer**  
-🚀 *Architecting scalable APIs, resilient data pipelines, and deterministic AI systems for enterprise production.*
+**Muhammad Raz CH** · Full-stack & backend engineer · Bangalore, India
 
-I specialize in rapid technical deployment—embedding directly with clients to translate ambiguous operational bottlenecks into high-ROI, stable software ecosystems. My engineering philosophy optimizes for execution speed, reliability, and blocker prevention.
+I build real products and wire AI into them when it actually helps. For the past year I worked as a Forward Deployed Engineer: I sat with business owners, mapped how their work really runs, and built the software around it.
 
----
-
-## 🛠 Tech Stack & Expertise
-
-*   **Backend & Architecture:** Node.js, Python, FastAPI, NestJS, PostgreSQL (Supabase, Edge Functions), Redis, BullMQ
-*   **Applied AI & Microservices:** LangGraph, LangChain, pgvector, Deterministic AI Orchestration, RAG Pipelines
-*   **Frontend & Mobile:** React, TypeScript, Next.js, Tailwind CSS, Flutter, PWAs
-*   **Infrastructure & Security:** Async queues, batch processing, JWT/Session Auth, Row-Level Security (RLS)
+🟢 **Open to:** remote roles, freelance projects, and product-company jobs (full-stack, backend, software engineer, forward deployed engineer).
 
 ---
 
-## 🧠 What I'm Building & Shipping
+## Things I've built
 
-**1. Enterprise AI Procurement Pipelines (Python/FastAPI/LangGraph)**
-*   Architecting deterministic decision engines that process massive ERP datasets (890K+ rows).
-*   Isolating LLMs strictly for bounded narration to ensure 100% reproducible and auditable outputs.
-*   Resolving heavy parallel API crash loops via strict concurrency caps and batch writes.
+**[Tailor Assistant](https://github.com/gitmen321/tailor_ai_chatbot)** · [Live demo](https://tailoraichatbot.vercel.app/)
+A Malayalam voice assistant and WhatsApp bot I made for my mother's tailoring work. It answers from her sewing-machine manual (RAG with pgvector) instead of guessing. React, Express, Gemini, Supabase.
 
-**2. Scalable Async Infrastructure & Auth (NestJS/PostgreSQL/Redis)**
-*   Building production-grade session auth (JWT + Refresh rotation, Device tracking, Google OAuth).
-*   Implementing resilient async infrastructure using Redis + BullMQ for background workers with exponential backoff.
+**[RZV CRM & Rewards Platform](https://github.com/gitmen321/rzv_backend)** · [Live demo](https://rzv-frontend.vercel.app/)
+A backend built for reliability: MongoDB transactions, Redis cache-aside, rate limiting, JWT refresh rotation, RBAC, audit logs, and event-driven cache invalidation. Node.js, Express, Next.js.
 
-**3. Cross-Platform Operations Platforms (React/TypeScript/Supabase)**
-*   Shipping multi-tenant PWAs integrating hardware data ingestion, biometrics, and zero-downtime security migrations.
-
----
-
-## 📊 GitHub Stats
-
-![Raaz's GitHub stats](https://github-readme-stats.vercel.app/api?username=raazraz&show_icons=true&theme=tokyonight)
+**Client projects (code is private):**
+- **Station Command:** automated two fuel stations with Linux scripts, cron jobs, and a PostgreSQL sync that recovers after restarts and avoids duplicates. 30+ dashboard pages and 1,700+ transactions a day.
+- **Rozana Procurement Intelligence Engine:** a 7-node LangGraph workflow over 893,437 sales and inventory records that gives procurement purchase recommendations, traced with LangSmith.
+- **Tally MCP Assistant:** an MCP server that lets business owners ask questions about their Tally accounting data in plain language, connected securely through Cloudflare Tunnel.
 
 ---
 
-## 📫 Let's Connect
+## What I work with
 
-*   **LinkedIn:** [linkedin.com/in/raaz-ch-a77535277](https://linkedin.com/in/raaz-ch-a77535277/)
-*   **Portfolio:** [raazportfolio.vercel.app](https://raazportfolio.vercel.app/)
-*   **Email:** raazraz621@gmail.com
+**Backend:** Node.js, NestJS, Express, Python (FastAPI), PostgreSQL, MongoDB, Redis
+**Frontend & mobile:** React, Next.js, TypeScript, Flutter
+**AI integration:** LangGraph, RAG, pgvector, MCP, LangSmith
+**Shipping:** Docker, CI/CD, AWS, Vercel
+
+I'm not a model researcher. I connect AI to real data and real workflows, and I check that it behaves.
+
+---
+
+## Say hi
+
+📩 raazraz621@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/raaz-ch-a77535277/) · 🌐 [Portfolio](https://raazportfolio.vercel.app/)
