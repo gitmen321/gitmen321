@@ -4,7 +4,7 @@
 
 I build real products and wire AI into them when it actually helps. For the past year I worked as a Forward Deployed Engineer: I sat with business owners, mapped how their work really runs, and built the software around it.
 
-🟢 **Open to:** remote roles, freelance projects, and product-company jobs (full-stack, backend, software engineer, forward deployed engineer).
+🟢 **Open to:** remote roles, freelance projects, and company jobs (full-stack, backend, software engineer, forward deployed engineer).
 
 ---
 
